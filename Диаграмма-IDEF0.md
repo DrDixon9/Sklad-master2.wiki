@@ -1,10 +1,11 @@
-https://github.com/DrDixon9/Sklad-master2/blob/master/Osipyan_accSystem2.rsf
+https://github.com/DrDixon9/Sklad-master2/blob/master/Osipyan_accSystem2%20(1).rsf
 * 1 уровень:
-![](https://sun9-61.userapi.com/c857624/v857624183/1f4028/txhhWAuZzIQ.jpg)
+![](https://sun9-8.userapi.com/c855536/v855536745/229b19/St_VJbjRAz8.jpg)
 * 2 уровень:
-![](https://sun9-51.userapi.com/c857624/v857624183/1f4031/mTTFGtkNoAU.jpg)
+![](https://sun9-55.userapi.com/c855536/v855536745/229b10/JqvlrkNlydM.jpg)
 * 3 уровень:
-![](https://sun9-48.userapi.com/c857624/v857624183/1f403a/z-knH_NfSoo.jpg)
-![](https://sun9-7.userapi.com/c857624/v857624183/1f4043/UXuIQycVicE.jpg)
-![](https://sun9-49.userapi.com/c857624/v857624183/1f404c/J_cpLcmPRN4.jpg)
-![](https://sun9-21.userapi.com/c857624/v857624183/1f4055/2JQ776FtgJg.jpg)
+![](https://sun9-22.userapi.com/c855536/v855536745/229b22/oZR33ohluHU.jpg)
+![](https://sun9-66.userapi.com/c855536/v855536745/229b2b/I2tPtbdqhOs.jpg)
+![](https://sun9-25.userapi.com/c855536/v855536745/229b34/v2hvJKgBT5A.jpg)
+![](https://sun9-15.userapi.com/c855536/v855536745/229b3d/MUM4wu7PdAY.jpg)
+
